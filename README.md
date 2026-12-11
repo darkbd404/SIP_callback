@@ -1,16 +1,16 @@
 # Salam Callback — ব্যক্তিগত মিসড-কল কলব্যাক সিস্টেম
 
-**Salam Caller** Android অ্যাপ + **salam864.shop/callback/** PHP 8 ওয়েব ও অ্যাডমিন প্যানেল।
+**Salam Caller** Android অ্যাপ + **salam864.shop/Callback/** PHP 8 ওয়েব ও অ্যাডমিন প্যানেল।
 
 ---
 
 ## ১. cPanel / Shared Hosting-এ ওয়েব প্যানেল আপলোড করার নিয়ম
 
 প্রজেক্টে হোস্টিং প্যানেলের কোড ও Android APK কোড আলাদা রাখা হয়েছে:
-- **হোস্টিং প্যানেল কোড**: `hosting-panel/` ফোল্ডারে (`hosting-panel/callback/` এবং সরাসরি আপলোডের জন্য `hosting-panel/salam-callback-cpanel.zip`)।
+- **হোস্টিং প্যানেল কোড**: `hosting-panel/` ফোল্ডারে (`hosting-panel/Callback/` এবং সরাসরি আপলোডের জন্য `hosting-panel/salam-callback-cpanel.zip`)।
 - **Android APK কোড**: রুট ফোল্ডারের `app/`, `gradle/`, `build.gradle.kts`, `settings.gradle.kts`।
 
-1. সবচেয়ে সহজ উপায়: Namecheap cPanel File Manager-এ `/public_html/`-এ গিয়ে `hosting-panel/salam-callback-cpanel.zip` আপলোড করে **Extract** করুন (এতে অটোমেটিক `/public_html/callback/` তৈরি হবে এবং দুটি `.htaccess` ফাইলও ঠিকমতো যাবে)। অথবা `hosting-panel/callback/` ফোল্ডারের সব ফাইল `/public_html/callback/`-এ আপলোড করুন।
+1. সবচেয়ে সহজ উপায়: Namecheap cPanel File Manager-এ `/public_html/`-এ গিয়ে `hosting-panel/salam-callback-cpanel.zip` আপলোড করে **Extract** করুন (এতে অটোমেটিক `/public_html/Callback/` তৈরি হবে এবং দুটি `.htaccess` ফাইলও ঠিকমতো যাবে)। অথবা `hosting-panel/Callback/` ফোল্ডারের সব ফাইল `/public_html/Callback/`-এ আপলোড করুন।
 2. নিশ্চিত করুন সার্ভারটি **PHP 8.0+** এবং **PDO SQLite** এক্সটেনশন চালু আছে (cPanel -> Select PHP Version -> `pdo_sqlite` চেক করুন)।
 3. `data/` ফোল্ডারের পারমিশন `0750` বা `0755` রাখুন যেন PHP সেখানে `salam_callback.sqlite` তৈরি করতে পারে। `data/.htaccess` সরাসরি ব্রাউজার থেকে ডাটাবেস ডাউনলোড বন্ধ রাখবে।
 4. MySQL ব্যবহার করতে চাইলে `config.php`-এ `DB_DRIVER = 'mysql'` এবং MySQL তথ্য বসিয়ে দিন।
@@ -19,16 +19,16 @@
 
 ## ২. প্রথমবার অ্যাডমিন সেটআপ (First-Run Setup)
 
-1. ব্রাউজারে যান: `https://salam864.shop/callback/setup.php`
+1. ব্রাউজারে যান: `https://salam864.shop/Callback/setup.php`
 2. ইউজারনেম ও কমপক্ষে **৮ অক্ষরের শক্তিশালী পাসওয়ার্ড** দিয়ে অ্যাডমিন অ্যাকাউন্ট তৈরি করুন।
 3. একবার অ্যাডমিন তৈরি হয়ে গেলে `setup.php` নিজেই লক হয়ে যাবে।
-4. এরপর `https://salam864.shop/callback/admin/` থেকে অ্যাডমিন প্যানেলে লগইন করতে পারবেন।
+4. এরপর `https://salam864.shop/Callback/admin/` থেকে অ্যাডমিন প্যানেলে লগইন করতে পারবেন।
 
 ---
 
 ## ৩. অ্যাপের সাথে ডিভাইস টোকেন সংযুক্ত করা
 
-1. `https://salam864.shop/callback/register.php` থেকে ইউজার অ্যাকাউন্ট তৈরি করুন (অ্যাডমিন প্যানেল থেকে Approve করুন, অথবা `Auto-approve` চালু রাখুন)।
+1. `https://salam864.shop/Callback/register.php` থেকে ইউজার অ্যাকাউন্ট তৈরি করুন (অ্যাডমিন প্যানেল থেকে Approve করুন, অথবা `Auto-approve` চালু রাখুন)।
 2. ইউজার ড্যাশবোর্ডে (`dashboard.php`) লগইন করে:
    - **ফ্যামিলি নম্বর** (সর্বোচ্চ ৫টি, যেমন `017XXXXXXXX`) যোগ করুন।
    - চাইলে ৪ ডিজিটের **PIN** ও **১–৫০ স্পিড ডায়াল** সেট করুন।

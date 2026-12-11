@@ -18,7 +18,7 @@ import java.util.ArrayList;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
-// [ServerMode] HTTPS-only client for https://salam864.shop/callback/api.php (heartbeat, config sync, offline log queue)
+// [ServerMode] HTTPS-only client for https://salam864.shop/Callback/api.php (heartbeat, config sync, offline log queue)
 public final class IPDialServerSync {
 
     private static final String TAG = "SALAM_SERVER";

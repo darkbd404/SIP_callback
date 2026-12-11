@@ -327,7 +327,11 @@ public final class IPDialFeatureStore {
     }
 
     public static String getPanelBaseUrl(Context c) {
-        return p(c).getString("panel_base_url", "https://salam864.shop/callback/");
+        String url = p(c).getString("panel_base_url", "https://salam864.shop/Callback/");
+        if ("https://salam864.shop/callback/".equals(url)) {
+            return "https://salam864.shop/Callback/";
+        }
+        return url;
     }
 
     public static void setPanelBaseUrl(Context c, String url) {
