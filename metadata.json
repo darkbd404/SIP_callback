@@ -1,0 +1,6 @@
+{
+  "name": "Salam Caller",
+  "description": "Personal SIP VoIP caller with Server Mode missed-call callback, IVR, and companion web panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

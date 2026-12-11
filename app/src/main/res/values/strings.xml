@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Salam Caller</string>
+    <string name="server_mode_title">Server Mode</string>
+    <string name="server_mode_title_bn">সার্ভার মোড</string>
+    <string name="open_web_panel">Open Web Panel</string>
+    <string name="open_admin_panel">Admin Panel</string>
+    <string name="battery_optimization_title">Background &amp; Battery Optimization</string>
+    <string name="autostart_guide_message">For reliable background operation on Xiaomi, Oppo, Vivo, or Realme phones, please enable Auto-Start and set Battery Saver to No Restrictions in system settings.</string>
+</resources>
